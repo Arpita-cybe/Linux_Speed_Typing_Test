@@ -1,0 +1,7 @@
+arpita,1234,7814064687,arpita0298.be23@chitkara.edu.in
+arpita,1234,7814064687,adbc@gmail.com
+raina,1234,9462617181,abc@gmail.com
+aryan dhiman,1234,889898328,aryan@gmail.com
+sanchit lekhi,1234,892823820,sanchit@gmai.com
+arushi,123,837828383,arushi@gmail.com
+arpita,Raina,7814064687,arpita@gmail.com
